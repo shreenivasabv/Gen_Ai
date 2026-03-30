@@ -1,0 +1,42 @@
+.summary-card {
+  width: 70%;
+  background: #1e293b;
+  margin-top: 40px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.4);
+}
+
+.summary-title {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #00bfff;
+}
+
+.summary-content {
+  line-height: 1.7;
+  color: #e2e8f0;
+  font-size: 16px;
+  white-space: pre-wrap;
+}
+
+.summary-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+.copy-btn,
+.download-btn {
+  padding: 10px 16px;
+  border: none;
+  background: #00bfff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.copy-btn:hover,
+.download-btn:hover {
+  background: #0284c7;
+}

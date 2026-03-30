@@ -1,0 +1,15 @@
+const mongoose = require("mongoose");
+
+const summarySchema = new mongoose.Schema({
+
+  title: String,
+  summary: String,
+  keywords: [String],
+  createdAt: {
+    type: Date,
+    default: Date.now
+  }
+
+});
+
+module.exports = mongoose.model("Summary", summarySchema);
